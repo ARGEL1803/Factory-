@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 600" font-family="Arial, sans-serif" font-size="12.5">
+<defs><marker id="op" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="6" orient="auto"><path d="M1,1 L12,6 L1,11" fill="none" stroke="#333" stroke-width="1.3"/></marker><marker id="tr" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="14" refY="7" orient="auto"><polygon points="1,1 14,7 1,13" fill="#fff" stroke="#333" stroke-width="1.3"/></marker></defs>
+<rect width="1130" height="600" fill="#fff"/>
+<text x="565.0" y="28" text-anchor="middle" font-size="17" font-weight="bold">Factory Method Design Pattern: Atención y Seguimiento de Solicitudes</text>
+<rect x="40" y="50" width="491.20000000000005" height="158" fill="#fff8e1" stroke="#333" stroke-width="1.3"/>
+<text x="285.6" y="65" text-anchor="middle" font-size="11">«abstract»</text>
+<text x="285.6" y="81" text-anchor="middle" font-weight="bold" font-style="italic">ProcesadorDeSolicitudes</text>
+<line x1="40" y1="90" x2="531.2" y2="90" stroke="#333"/>
+<text x="48" y="108">- consecutivo : AtomicInteger</text>
+<text x="48" y="125">- registradas : List&lt;Solicitud&gt;</text>
+<line x1="40" y1="132" x2="531.2" y2="132" stroke="#333"/>
+<text x="48" y="150">+ procesar(solicitante, asunto) : Solicitud {final}</text>
+<text x="48" y="167"># crearSolicitud(numero, solicitante, asunto) : Solicitud {abstract}</text>
+<text x="48" y="184"># notificar(solicitud) : void</text>
+<text x="48" y="201">+ getRegistradas() : List&lt;Solicitud&gt;</text>
+<rect x="700" y="50" width="215.20000000000002" height="150" fill="#eefaf0" stroke="#333" stroke-width="1.3"/>
+<text x="807.6" y="65" text-anchor="middle" font-size="11">«interface»</text>
+<text x="807.6" y="81" text-anchor="middle" font-weight="bold">Solicitud</text>
+<line x1="700" y1="90" x2="915.2" y2="90" stroke="#333"/>
+<text x="708" y="108">+ folio() : String</text>
+<text x="708" y="125">+ solicitante() : String</text>
+<text x="708" y="142">+ asunto() : String</text>
+<text x="708" y="159">+ tipo() : String</text>
+<text x="708" y="176">+ areaResponsable() : String</text>
+<text x="708" y="193">+ plazoRespuestaDias() : int</text>
+<rect x="40" y="360" width="330" height="51" fill="#fff8e1" stroke="#333" stroke-width="1.3"/>
+<text x="205.0" y="378" text-anchor="middle" font-weight="bold">ProcesadorAcademico</text>
+<line x1="40" y1="386" x2="370" y2="386" stroke="#333"/>
+<text x="48" y="404"># crearSolicitud(...) : Solicitud</text>
+<rect x="40" y="440" width="330" height="51" fill="#fff8e1" stroke="#333" stroke-width="1.3"/>
+<text x="205.0" y="458" text-anchor="middle" font-weight="bold">ProcesadorAdministrativo</text>
+<line x1="40" y1="466" x2="370" y2="466" stroke="#333"/>
+<text x="48" y="484"># crearSolicitud(...) : Solicitud</text>
+<rect x="40" y="520" width="330" height="51" fill="#fff8e1" stroke="#333" stroke-width="1.3"/>
+<text x="205.0" y="538" text-anchor="middle" font-weight="bold">ProcesadorQueja</text>
+<line x1="40" y1="546" x2="370" y2="546" stroke="#333"/>
+<text x="48" y="564"># crearSolicitud(...) : Solicitud</text>
+<rect x="700" y="360" width="298.0" height="65" fill="#eefaf0" stroke="#333" stroke-width="1.3"/>
+<text x="849.0" y="375" text-anchor="middle" font-size="11">«record»</text>
+<text x="849.0" y="391" text-anchor="middle" font-weight="bold">SolicitudAcademica</text>
+<line x1="700" y1="400" x2="998.0" y2="400" stroke="#333"/>
+<text x="708" y="418">+ tipo() / areaResponsable() / plazo = 5</text>
+<rect x="700" y="440" width="304.90000000000003" height="65" fill="#eefaf0" stroke="#333" stroke-width="1.3"/>
+<text x="852.45" y="455" text-anchor="middle" font-size="11">«record»</text>
+<text x="852.45" y="471" text-anchor="middle" font-weight="bold">SolicitudAdministrativa</text>
+<line x1="700" y1="480" x2="1004.9000000000001" y2="480" stroke="#333"/>
+<text x="708" y="498">+ tipo() / areaResponsable() / plazo = 10</text>
+<rect x="700" y="520" width="298.0" height="65" fill="#eefaf0" stroke="#333" stroke-width="1.3"/>
+<text x="849.0" y="535" text-anchor="middle" font-size="11">«record»</text>
+<text x="849.0" y="551" text-anchor="middle" font-weight="bold">SolicitudQueja</text>
+<line x1="700" y1="560" x2="998.0" y2="560" stroke="#333"/>
+<text x="708" y="578">+ tipo() / areaResponsable() / plazo = 3</text>
+<polyline points="40.0,385.5 15.0,385.5 15.0,129.0 40.0,129.0" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#tr)"/>
+<polyline points="40.0,465.5 15.0,465.5 15.0,129.0 40.0,129.0" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#tr)"/>
+<polyline points="40.0,545.5 15.0,545.5 15.0,129.0 40.0,129.0" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#tr)"/>
+<polyline points="998.0,392.5 1050.0,392.5 1050.0,125.0 915.2,125.0" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#tr)"/>
+<polyline points="1004.9,472.5 1050.0,472.5 1050.0,125.0 915.2,125.0" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#tr)"/>
+<polyline points="998.0,552.5 1050.0,552.5 1050.0,125.0 915.2,125.0" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#tr)"/>
+<polyline points="370.0,387.3 700.0,390.9" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#op)"/>
+<text x="535.0" y="383.1" text-anchor="middle" font-size="11">«crea»</text>
+<polyline points="370.0,467.3 700.0,470.9" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#op)"/>
+<text x="535.0" y="463.1" text-anchor="middle" font-size="11">«crea»</text>
+<polyline points="370.0,547.3 700.0,550.9" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#op)"/>
+<text x="535.0" y="543.1" text-anchor="middle" font-size="11">«crea»</text>
+<polyline points="531.2,127.1 700.0,125.8" fill="none" stroke="#333" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#op)"/>
+<text x="615.6" y="120.5" text-anchor="middle" font-size="11">usa</text>
+</svg>

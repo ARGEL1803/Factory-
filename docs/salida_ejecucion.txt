@@ -1,0 +1,20 @@
+=== Atención y Seguimiento de Solicitudes — Demostración Factory Method ===
+
+--- 1. Mismo flujo, distinto producto ---
+Procesador: ProcesadorAcademico
+   [Notificación] ACA-0001 registrada. Área: Control Escolar. Plazo: 5 días hábiles.
+   Producto creado: SolicitudAcademica | ACA-0001 | Trámite académico | plazo 5 días
+Procesador: ProcesadorAdministrativo
+   [Notificación] ADM-0001 registrada. Área: Servicios Administrativos. Plazo: 10 días hábiles.
+   Producto creado: SolicitudAdministrativa | ADM-0001 | Trámite administrativo | plazo 10 días
+Procesador: ProcesadorQueja
+   [Notificación] QUE-0001 registrada. Área: Atención Ciudadana. Plazo: 3 días hábiles.
+   Producto creado: SolicitudQueja | QUE-0001 | Queja o sugerencia | plazo 3 días
+
+--- 2. Folios consecutivos por variante ---
+   [Notificación] ACA-0002 registrada. Área: Control Escolar. Plazo: 5 días hábiles.
+Segundo trámite académico -> ACA-0002
+
+--- 3. El flujo estable valida los datos ---
+Error controlado: El solicitante y el asunto son obligatorios.
+Solicitudes registradas por el procesador académico: 2 (esperado: 2)
